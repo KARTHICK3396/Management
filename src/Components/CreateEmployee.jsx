@@ -6,6 +6,7 @@ import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import "../StyleComponents/CreateEmployee.css";
 
+
 function CreateEmployee() {
   const dispatch = useDispatch();
   const URL = "http://localhost:8085/api/employees";
@@ -17,8 +18,9 @@ function CreateEmployee() {
     project: Yup.string().required("Project is required"),
     type: Yup.string().required("Type is required"),
     status: Yup.string().required("Status is required"),
-    image: Yup.mixed().required("Image is required"),
+    image: Yup.mixed().required("Image is requiredssss"),
   });
+
 
   const handleSubmit = async (values, { setSubmitting, resetForm }) => {
     const formData = new FormData();
